@@ -1,0 +1,35 @@
+If you're using a recent Mac made, this should work. Otherwise it wouldn't hurt to look at the system requirements:
+
+Only the following Macs are capable of starting up elementary OS/Linux from a USB drive:
+
+    Macbook7,1 (Mid 2010) or newer
+    MacBook Pro7,1 (Mid 2010) or newer
+    MacBook Air3,2 (Late 2010) or newer
+    Mac Mini5,1 (Mid 2011) or newer
+    iMac13,1 (Late 2012) or newer
+    Mac Pro5,1 (Mid 2010) or newer
+
+Please don't create a bug report if your Mac is below the system requirements. Check out the Mac Linux USB Loader instead. Alternaltively, create a DVD based installer instead. If there's a mistake in this list, please report it.
+
+To find out what Mac you have, open the Apple menu and select "About this Mac", and in OS X Mavericks and below, select "More Info" to match the "Model Identifier" to the selection above.
+
+Then, [download](https://github.com/linusbobcat/create-elementary-os-installer/releases) the latest version and unarchive it.
+
+### Select the elementary OS ISO file
+
+![](Screenshots/Select File.png)
+
+### Select the USB drive you wish to use and confirm you want to use it
+
+![](Screenshots/Select Drive.png)
+![](Screenshots/Drive Warning.png)
+
+### Enjoy your Installer
+
+![](Screenshots/Success.png)
+
+(Note: the UI text might differ from shown.)
+
+## Restoring USB Drives
+
+On OS X Yosemite and below, open Disk Utility and choose the "Partition" or "Erase" function. On El Capitan and above, use the included "Restore USB Drive" tool.
