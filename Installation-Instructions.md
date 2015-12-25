@@ -13,20 +13,20 @@ Please don't create a bug report if your Mac is below the system requirements. C
 
 Then, follow the instructions below:
 
-1. To find out what Mac you have, open the Apple menu and select "About this Mac", and in OS X Mavericks and below, select "More Info" to match the "Model Identifier" to the selection above.
+- (Semi-optional) Find out what Mac you have. Open the Apple menu and select "About this Mac", and in OS X Mavericks and below, select "More Info" to match the "Model Identifier" to the selection above.
 
-2. [Download](https://github.com/linusbobcat/create-elementary-os-installer/releases) the latest version and unarchive it.
+- [Download](https://github.com/linusbobcat/create-elementary-os-installer/releases) the latest version and unarchive it.
 
-3. Select the elementary OS ISO file you downloaded
+- Select the elementary OS ISO file you downloaded
 
 ![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/Select%20File.png)
 
-4. Select the USB drive you wish to use and confirm you want to use it
+- Select the USB drive you wish to use and confirm you want to use it
 
 ![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/Select%20Drive.png)
 ![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/Drive%20Warning.png)
 
-5. Enjoy your Installer. The resulting drive will work on the Macs listed above, and any PC capable of booting USB drives.
+- Enjoy your Installer. The resulting drive will work on the Macs listed above, and any PC capable of booting USB drives.
 
 ![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/Success.png)
 
