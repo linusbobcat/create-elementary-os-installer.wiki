@@ -9,9 +9,9 @@ Only the following Macs are capable of starting up elementary OS/Linux from a US
     iMac13,1 (Late 2012) or newer
     Mac Pro5,1 (Mid 2010) or newer
 
-Please don't create a bug report if your Mac is below the system requirements. Check out the Mac Linux USB Loader instead. Alternatively, create a DVD based installer instead. If there's a mistake in this list, please report it.
+Please don't create a bug report if your Mac is below the system requirements. Check out the [Mac Linux USB Loader](https://github.com/SevenBits/Mac-Linux-USB-Loader) instead. Alternatively, create a DVD based installer instead. If there's a mistake in this list, please report it.
 
-Then follow the instructions below:
+Then, follow the instructions below:
 
 1. To find out what Mac you have, open the Apple menu and select "About this Mac", and in OS X Mavericks and below, select "More Info" to match the "Model Identifier" to the selection above.
 
