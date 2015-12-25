@@ -1,7 +1,9 @@
 Create elementary OS Installer supports localization and will try to use the system language when available. Otherwise it will fallback to English.
 
 ## Translating this project to your own language
-If you're running elementary OS, any other Linux, or Windows, you can still contribute. **OS X is not required!**
+If you're running elementary OS, any other Linux, or Windows, you can still contribute. 
+
+### OS X is not required for this!
 
 1. Fork the project
 2. Find out your language code.
