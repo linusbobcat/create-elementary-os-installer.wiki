@@ -1,4 +1,16 @@
-If you want to help with translate this to your own language, find out what your language code is and start editing the translation folder at "Create elementary OS Installer/Contents/Resources/en.lproj/Localization.strings" and "Restore USB Drive/Contents/Resources/en.lproj/Localization.strings". Replace "en.lproj" with your own language code, you may need to edit both the regular language code as well as the "language.lproj" one. You do not require OS X in order to contribute. Make sure the "localization.strings" file is encoded in utf-16.
+Create elementary OS Installer supports localization and will try to use the system language when available. Otherwise it will fallback to English.
+
+## Translating this project to your own language
+If you're running elementary OS, any other Linux, or Windows, you can still contribute. **OS X is not required!**
+
+1. Fork the project
+2. Find out your language code.
+3. Edit the file in the folder ``appname.app/Contents/Resources/en.lproj/Localization.strings``. Substitute "en.lproj" for your own language code.
+4. If another folder exists called ``appname.app/Contents/Resources/Yourlanguage.lproj/``, make sure to edit that as well.
+5. Optional: Save the files as UTF-16 if possible.
+6. Send in your pull request.
+
+Note: Please translate the names of the app themselves, namely "Create elementary OS" and "Restore USB Drive" as well. I'll use that to create a translated plist so that the app will use the localized name in Finder.
 
 ## Translation Status
 
@@ -64,7 +76,7 @@ th
 
 tr
 
-uk
+~~uk - done (I think)~~
 
 vi
 
