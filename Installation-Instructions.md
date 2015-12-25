@@ -34,4 +34,6 @@ Then follow the instructions below:
 
 ## Restoring USB Drives
 
-On OS X Yosemite and below, open Disk Utility and choose the "Partition" or "Erase" function. On El Capitan and above, use the included "Restore USB Drive" tool.
+On OS X Yosemite and below, open Disk Utility and choose the "Partition" or "Erase" function. 
+
+There's a bug in El Capitan and above that prevents Disk Utility from restoring drives. In the meantime, use the included "Restore USB Drive" tool.
