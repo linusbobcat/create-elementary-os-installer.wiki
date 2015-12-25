@@ -14,7 +14,7 @@ If you're running elementary OS, any other Linux, or Windows, you can still cont
 
 Note: Please translate the names of the app themselves, namely "Create elementary OS" and "Restore USB Drive" as well. I'll use that to create a translated plist so that the app will use the localized name in Finder.
 
-Don't know how to use Github? Feel free to make the changes, and email the files to linusbobcat (at) gmail (.) com
+Don't know how to use Github? Feel free to make the changes, and email the files to ``linusbobcat (at) gmail (.) com``
 
 ## Translation Status
 
