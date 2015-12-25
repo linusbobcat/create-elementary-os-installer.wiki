@@ -9,24 +9,26 @@ Only the following Macs are capable of starting up elementary OS/Linux from a US
     iMac13,1 (Late 2012) or newer
     Mac Pro5,1 (Mid 2010) or newer
 
-Please don't create a bug report if your Mac is below the system requirements. Check out the Mac Linux USB Loader instead. Alternaltively, create a DVD based installer instead. If there's a mistake in this list, please report it.
+Please don't create a bug report if your Mac is below the system requirements. Check out the Mac Linux USB Loader instead. Alternatively, create a DVD based installer instead. If there's a mistake in this list, please report it.
 
-To find out what Mac you have, open the Apple menu and select "About this Mac", and in OS X Mavericks and below, select "More Info" to match the "Model Identifier" to the selection above.
+Then follow the instructions below:
 
-Then, [download](https://github.com/linusbobcat/create-elementary-os-installer/releases) the latest version and unarchive it.
+1. To find out what Mac you have, open the Apple menu and select "About this Mac", and in OS X Mavericks and below, select "More Info" to match the "Model Identifier" to the selection above.
 
-### Select the elementary OS ISO file
+2. [Download](https://github.com/linusbobcat/create-elementary-os-installer/releases) the latest version and unarchive it.
+
+3. Select the elementary OS ISO file you downloaded
 
 ![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/Select%20File.png)
 
-### Select the USB drive you wish to use and confirm you want to use it
+4. Select the USB drive you wish to use and confirm you want to use it
 
-![](Screenshots/Select Drive.png)
-![](Screenshots/Drive Warning.png)
+![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/Select%20Drive.png)
+![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/Drive%20Warning.png)
 
-### Enjoy your Installer
+5. Enjoy your Installer
 
-![](Screenshots/Success.png)
+![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/Success.png)
 
 (Note: the UI text might differ from shown.)
 
