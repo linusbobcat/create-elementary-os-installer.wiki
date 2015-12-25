@@ -46,15 +46,15 @@ no
 
 pl
 
-pt_BR
+pt_BR - 1/2 *Restore USB Drive* still needs to be translated
 
-pt_PT
+pt_PT - 1/2 *Restore USB Drive* still needs to be translated
 
-pt
+pt - 1/2 *Restore USB Drive* still needs to be translated
 
 ro
 
-ru
+ru - 1/2 *Restore USB Drive* still needs to be translated
 
 sk
 
