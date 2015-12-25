@@ -3,37 +3,71 @@ If you want to help with translate this to your own language, find out what your
 ## Translation Status
 
 ar
+
 ca
+
 cs
+
 da
+
 de / German
+
 Dutch
+
 el
+
 en / English
+
 es_MX
+
 es / Spanish
+
 fi
+
 fr / French
+
 he
+
 hr
+
 hu
+
 id
+
 Italian / it
+
 Japanese
+
 ko
+
 ms
+
 no
+
 pl
+
 pt_BR
+
 pt_PT
+
 pt
+
 ro
+
 ru
+
 sk
+
 sv
+
 th
+
 tr
+
 uk
+
 vi
+
 zh_CN
+
 zh_TW
