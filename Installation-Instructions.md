@@ -26,11 +26,14 @@ Then follow the instructions below:
 ![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/Select%20Drive.png)
 ![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/Drive%20Warning.png)
 
-5. Enjoy your Installer
+5. Enjoy your Installer. The resulting drive will work on the Macs listed above, and any PC capable of booting USB drives.
 
 ![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/Success.png)
 
 (Note: the UI text might differ from shown.)
+
+## Administrative Privileges
+This app requires administrative privileges because of the use of dd.
 
 ## Restoring USB Drives
 
