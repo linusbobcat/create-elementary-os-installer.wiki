@@ -4,27 +4,27 @@ If you want to help with translate this to your own language, find out what your
 
 ar
 
-ca
+~~ca - Done~~
 
 cs
 
 da
 
-de / German
+~~de / German - Done~~
 
 Dutch
 
 el
 
-en / English
+~~en / English - Done~~
 
-es_MX
+~~es_MX - Done~~
 
-es / Spanish
+~~es / Spanish - Done~~
 
 fi
 
-fr / French
+~~fr / French - Done~~
 
 he
 
@@ -38,7 +38,7 @@ Italian / it
 
 Japanese
 
-ko
+~~ko - Done~~
 
 ms
 
