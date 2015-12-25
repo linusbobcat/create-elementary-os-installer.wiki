@@ -17,7 +17,7 @@ Then, [download](https://github.com/linusbobcat/create-elementary-os-installer/r
 
 ### Select the elementary OS ISO file
 
-![](Screenshots/Select File.png)
+![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/Select%20File.png)
 
 ### Select the USB drive you wish to use and confirm you want to use it
 
