@@ -13,7 +13,7 @@ Please don't create a bug report if your Mac is below the system requirements. C
 
 Then, follow the instructions below:
 
-- (Semi-optional) Find out what Mac you have. Open the Apple menu and select "About this Mac", and in OS X Mavericks and below, select "More Info" to match the "Model Identifier" to the selection above.
+- (Semi-optional) Find out what Mac you have. Open the Apple menu and select "About this Mac". In OS X Mavericks and below, select "More Info" afterwards. Check the "Model Identifier" to see whether or not your Mac is supported.
 
 - [Download](https://github.com/linusbobcat/create-elementary-os-installer/releases) the latest version and unarchive it.
 
