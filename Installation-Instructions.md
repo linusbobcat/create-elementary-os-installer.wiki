@@ -2,12 +2,12 @@ If you're using a recent Mac that was made within a few years ago, this should w
 
 Only the following Macs are capable of starting up elementary OS/Linux from a USB drive:
 
-    Macbook7,1 (Mid 2010) or newer
-    MacBook Pro7,1 (Mid 2010) or newer
-    MacBook Air3,2 (Late 2010) or newer
-    Mac Mini5,1 (Mid 2011) or newer
-    iMac13,1 (Late 2012) or newer
-    Mac Pro5,1 (Mid 2010) or newer
+- Macbook7,1 (Mid 2010) or newer
+- MacBook Pro7,1 (Mid 2010) or newer
+- MacBook Air3,2 (Late 2010) or newer
+- Mac Mini5,1 (Mid 2011) or newer
+- iMac13,1 (Late 2012) or newer
+- Mac Pro5,1 (Mid 2010) or newer
 
 Then, follow the instructions below:
 
