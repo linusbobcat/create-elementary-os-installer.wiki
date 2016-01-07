@@ -16,6 +16,10 @@ Note: Please translate the names of the app themselves, namely "Create elementar
 
 Don't know how to use Git or Github? Feel free to make the changes, and email the files to ``linusbobcat (at) gmail (.) com``
 
+## Testing Translations
+Testing translations without creating or restoring elementary OS USBs' is easy as long as you have OS X. Just open any of the apps in Applescript, comment out the whole script, add the contents of ``language-tester.scpt``, and run the script. Do note that you can't make edit any translations while Applescript Editor/Script Editor is open as it won't pick up any of the changes made.
+
+
 ## Translation Status
 
 ar
@@ -80,7 +84,7 @@ th
 
 tr
 
-~~uk - done (I think)~~
+~~uk - Should be done?~~
 
 vi
 
