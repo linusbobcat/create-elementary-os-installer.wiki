@@ -13,6 +13,8 @@ Then, follow the instructions below:
 
 - (Semi-optional) Find out what Mac you have. Open the Apple menu and select "About this Mac". In OS X Mavericks and below, select "More Info" afterwards. Check the "Model Identifier" to see whether or not your Mac is supported.
 
+- (semi-optional) Make sure you have all firmware updates installed. To check for available updates, open the Apple Menu and select either "Software Update…" or "App Store…" Make sure to install any updates labeled with "Firmware" and "Boot Camp". Updates to OS X itself also sometimes include firmware updates, so it's advised to install those too.
+
 - [Download](https://github.com/linusbobcat/create-elementary-os-installer/releases) the latest version and unarchive it.
 
 - Select the elementary OS ISO file you downloaded
