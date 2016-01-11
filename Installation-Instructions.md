@@ -28,8 +28,10 @@ Then, follow the instructions below:
 
 - Wait. Grab a cup of coffee or watch cat videos while the disk is being written. On OS X Mavericks and below, no progress is shown. On OS X Yosemite and above, an undetermined progress bar is shown.
 
-- Enjoy your Installer. The resulting drive will work on the Macs listed above, and any PC capable of booting USB drives.
+![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/progress%20bar.png)
 
+- Enjoy your Installer. The resulting drive will work on the Macs listed above, and any PC capable of booting USB drives.
+![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/notification.png)
 ![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/Success.png)
 
 (Note: the UI text might differ from shown.)
