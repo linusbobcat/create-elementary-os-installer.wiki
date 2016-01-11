@@ -37,6 +37,6 @@ This app requires administrative privileges because of the use of dd.
 
 ## Restoring USB Drives
 
-On OS X Yosemite and below, open Disk Utility and choose the "Partition" or "Erase" function. 
+On OS X Yosemite and below, open Disk Utility and choose the "Partition" or "Erase" function. If you've stopped the app while it was busy writing the disk, Disk Utility might refuse to reformat it the first time. If this happens, wait a few minutes and try again. If it still doesn't work after then, keep trying at least 5 times. It might be wise to play around with partitioning it using "free space" as the partition type.
 
-There's a bug in El Capitan and above that prevents Disk Utility from restoring drives. In the meantime, use the included "Restore USB Drive" tool.
+There's a bug in El Capitan and above that prevents Disk Utility from restoring drives. In the meantime, use the included "Restore USB Drive" tool. This should also work on partial-dded disks as long as it mounts.
