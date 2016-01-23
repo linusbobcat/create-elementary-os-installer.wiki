@@ -1,5 +1,7 @@
 Create elementary OS Installer supports localization and will try to use the system language when available. Otherwise it will fallback to English.
 
+##I'm currently moving the translations to Transifex, although PRs are still appreciated.
+
 ## Translating this project to your own language
 If you're running elementary OS, any other Linux, or Windows, you can still contribute. 
 
