@@ -1,6 +1,6 @@
 If you're using a recent Mac that was made within a few years ago, this should work. Older Intel Macs don't support booting Linux from USB drives without a complicated GRUB configuration. The [Mac Linux USB Loader](https://github.com/SevenBits/Mac-Linux-USB-Loader) should help with creating bootable USB installers with Macs older than the ones below and is a great option to use overall. Alternatively, create a DVD based installer instead. Please report any mistakes in this list, although please don't create bug reports of this not working if your Mac is below the system requirements.
 
-Only the following Macs are capable of starting up elementary OS/Linux from a USB drive natively:
+Only the following Macs are known to be capable of starting up elementary OS/Linux from a USB drive natively. A few older Macs might work in combination with rEFInd.
 
 - Macbook7,1 (Mid 2010) or newer
 - MacBook Pro7,1 (Mid 2010) or newer
