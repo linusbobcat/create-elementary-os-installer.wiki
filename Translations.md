@@ -16,9 +16,7 @@ Please read these notes carefully before translating.
 Do not translate "elementary OS" obviously. Don't translate any other name either.
 
 ### About Quotation marks and Guillemets (« »)
-Quotations have to be escaped, like so "\"this is a translation,\" said Linus". Applescript will treat the line in quotations as a string, while the quotations with a bash slash before are treated as a normal character.
-
-Guillements are treated as normal characters and don't need to be escaped.
+Change quotation marks into guillemets when needed.
 
 There are a few translation strings that literally only contain a quotation mark. If your language needs guillemets instead, do replace them.
 
