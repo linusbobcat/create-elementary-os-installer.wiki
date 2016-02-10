@@ -2,7 +2,7 @@ Create elementary OS Installer supports localization and will try to use the sys
 
 Translations are done via Transifex. Start translating [here](https://www.transifex.com/create-elementary-os-installer/create-elementary-os-installer/). You do not require OS X in order to contribute!
 
-(I still have a few things to do before I can accept any translations, although I'll be happy to add you as a contributor on Transifex.)
+(I'm currently in the process of transferring the old translations into Transifex and contacting the previous translators. I can still add you as a translation and notify you whether the language is ready to be translated or not.)
 
 ## Translation Notes
 Please read these notes carefully before translating.
