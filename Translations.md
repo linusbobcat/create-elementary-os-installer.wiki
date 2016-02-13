@@ -11,9 +11,9 @@ Please read these notes carefully before translating.
 **Some** app names need to be translated, this includes:
 - "Create elementary OS Installer"
 - "Restore USB Drive"
-- "Disk Utility", however be sure to use the actual name of it as given by Apple. Use Google to find out what it is if you don't have access to OS X.
+- "Disk Utility", however be sure to use the actual name of it from (Mac) OS X. Use Google to find out what it is if you don't have access to OS X. Some languages may not have this name translated.
 
-Do not translate "elementary OS" obviously. Don't translate any other name either.
+Make sure "elementary OS" is lowercase and don't translate it.
 
 ### About Quotation marks and Guillemets (« »)
 Change quotation marks into guillemets when needed.
