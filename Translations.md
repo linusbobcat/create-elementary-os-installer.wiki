@@ -8,12 +8,12 @@ Translations are done via Transifex. Start translating [here](https://www.transi
 Please read these notes carefully before translating.
 
 ### App Names
-**Some** app names need to be translated, this includes:
+**Only these** app names need to be translated:
 - "Create elementary OS Installer"
 - "Restore USB Drive"
 - "Disk Utility", however be sure to use the actual name of it from (Mac) OS X. Use Google to find out what it is if you don't have access to OS X. Some languages may not have this name translated.
 
-Make sure "elementary OS" is lowercase and don't translate it.
+Make sure "elementary OS" is lowercase and don't translate it. Leave everything else as is.
 
 ### About Quotation marks and Guillemets (« »)
 Change quotation marks into guillemets when needed.
