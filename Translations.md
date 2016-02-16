@@ -1,8 +1,6 @@
 Create elementary OS Installer supports localization and will try to use the system language when available. Otherwise it will fallback to English.
 
-Translations are done via Transifex. Start translating [here](https://www.transifex.com/create-elementary-os-installer/create-elementary-os-installer/). You do not require OS X in order to contribute!
-
-(I'm currently in the process of transferring the old translations into Transifex and contacting the previous translators. I can still add you as a translation and notify you whether the language is ready to be translated or not.)
+Translations are done via Transifex. Start translating [here](https://www.transifex.com/create-elementary-os-installer/create-elementary-os-installer/). You do not require OS X in order to contribute! Do read the translation notes.
 
 ## Translation Notes
 Please read these notes carefully before translating.
@@ -34,3 +32,5 @@ This is the default name that "Restore USB Drive" will use for the resulting USB
 
 ## Testing Translations
 Testing translations without creating or restoring elementary OS USBs' is easy as long as you have OS X. Just open any of the apps in Applescript, comment out the whole script, add the contents of ``language-tester.scpt``, and run the script. Do note that you can't edit any translations while Applescript Editor/Script Editor is open as it won't pick up any of the changes made.
+
+Last of all, please make sure your spelling and grammar are in good order.
