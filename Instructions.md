@@ -36,6 +36,10 @@ Then, follow the instructions below:
 
 ![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/Success.png)
 
+![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/diskunreadable.png)
+
+- You might get a warning that the resulting USB drive cannot be read. This is normal. If you choose to initialize it, it will be erased.
+
 (Note: the UI text might differ from shown.)
 
 ## Administrative Privileges
