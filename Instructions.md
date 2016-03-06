@@ -21,7 +21,7 @@ Then, follow the instructions below:
 
 ![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/Select%20File.png)
 
-- Select the USB drive you wish to use and confirm you want to use it
+- Select the USB drive you wish to use and confirm you want to use it. It will wipe the **entire** disk, not just the partition it references.
 
 ![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/Select%20Drive.png)
 ![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/Drive%20Warning.png)
