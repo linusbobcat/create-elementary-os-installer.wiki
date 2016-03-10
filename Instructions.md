@@ -26,8 +26,6 @@ If you're using a recent Mac that was made within a few years ago, this should w
 
 ![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/Success.png)
 
----
-
 ![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/diskunreadable.png)
 
 - On OS X Mavericks and below, you will get a warning that the resulting USB drive cannot be read. This is normal. If you choose to initialize it, it will be erased.
@@ -37,7 +35,9 @@ If you're using a recent Mac that was made within a few years ago, this should w
 ## Restoring USB Drives
 
 ### OS X Yosemite (10.10) and below
-Open Disk Utility and choose the "Partition" or "Erase" function. If you've stopped the app while it was busy writing the disk, Disk Utility might refuse to reformat it the first time. If this happens, wait a few minutes and try again. If it still doesn't work, keep trying a few times. Disk Utility can be finicky with this sometimes. It might be wise to play around with partitioning it using "free space" as the partition type.
+Open Disk Utility and choose the "Partition" or "Erase" function.
+
+If you've stopped the app while it was busy writing the disk, Disk Utility might refuse to reformat it the first time. If this happens, wait a few minutes and try again. If it still doesn't work, keep trying a few times. Disk Utility can be finicky with this sometimes. 
 
 ### OS X El Capitan (10.11) and above
-There's a bug in El Capitan and above that prevents Disk Utility from restoring drives. Use the included "Restore USB Drive" tool. This should also work on partially written disks as long as it shows up in Finder.
+El Capitan's Disk Utility will refuse to reformat resulting drives. Use the included "Restore USB Drive" tool instead. This should also work on partially written disks as long as it shows up in Finder.
