@@ -15,7 +15,7 @@ There are three options for older Macs that don't normally allow booting USB dri
 
 - The [Mac Linux USB Loader](https://sevenbits.github.io/Mac-Linux-USB-Loader/) is an app that allows creating bootable USB installers on OS X. It supports many older Macs that Create elementary OS Installer doesn't. It's also a great alternative to this project in general.
 
-- DVD based installers are incredibly reliable and work on every Intel-based Mac with a DVD drive. External USB DVD drives are also supported.
+- DVD based installers are incredibly reliable and work on every Intel-based Mac with a DVD drive. External USB DVD drives are also supported. To burn elementary OS to a DVD, right click on the ISO file you downloaded and select "Burn elementaryos-freya-xx.xx.iso to Disc"
 
 - A few older Macs might work when used in combination with [rEFInd](http://www.rodsbooks.com/refind/). Do note that this method is somewhat more advanced.
 
