@@ -1,9 +1,9 @@
 ### A Note on Older Macs
-If you're using a recent Mac that was made within a few years ago, this should work. Older Intel Macs don't support starting elementary OS/Linux from USB drives out of the box. For more information on older Macs and alternative options, read [this page](https://github.com/linusbobcat/create-elementary-os-installer/wiki/Older-Macs).
+If you're using a recent Mac that was made within a few years ago, this should work. Older Intel Macs don't support starting elementary OS/Linux from USB drives out of the box. Read [this page](https://github.com/linusbobcat/create-elementary-os-installer/wiki/Older-Macs) for more information.
 
 ---
 
-- (Recommended) Make sure you have all firmware updates installed. To check for available updates, open the Apple Menu and select either "Software Update…" or "App Store…" Make sure to install any updates labeled with "Firmware" and "Boot Camp". Updates to OS X itself also sometimes include firmware updates, so it's advised to install those too.
+- (Recommended Step) Make sure you have all firmware updates installed. To check for available updates, open the Apple Menu and select either "Software Update…" or "App Store…" Make sure to install any updates labeled with "Firmware" and "Boot Camp". Updates to OS X itself also sometimes include firmware updates, so it's advised to install those too.
 
 - [Download](https://github.com/linusbobcat/create-elementary-os-installer/releases) the latest version and unarchive it.
 
@@ -26,9 +26,11 @@ If you're using a recent Mac that was made within a few years ago, this should w
 
 ![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/Success.png)
 
+---
+
 ![](https://raw.githubusercontent.com/linusbobcat/create-elementary-os-installer/master/Screenshots/diskunreadable.png)
 
-- You might get a warning that the resulting USB drive cannot be read. This is normal. If you choose to initialize it, it will be erased.
+- On OS X Mavericks and below, you will get a warning that the resulting USB drive cannot be read. This is normal. If you choose to initialize it, it will be erased.
 
 ---
 
