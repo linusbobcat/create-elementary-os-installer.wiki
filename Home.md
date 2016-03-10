@@ -2,6 +2,6 @@
 
 ### [Instructions](https://github.com/linusbobcat/create-elementary-os-installer/wiki/Instructions)
 
-### [Instructions](https://github.com/linusbobcat/create-elementary-os-installer/wiki/OldMacs)
+### [Older Macs](https://github.com/linusbobcat/create-elementary-os-installer/wiki/Older-Macs)
 
 ### [Translations](https://github.com/linusbobcat/create-elementary-os-installer/wiki/Translations)
