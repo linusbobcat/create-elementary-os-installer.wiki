@@ -40,4 +40,6 @@ Open Disk Utility and choose the "Partition" or "Erase" function.
 If you've stopped the app while it was busy writing the disk, Disk Utility might refuse to reformat it the first time. If this happens, wait a few minutes and try again. If it still doesn't work, keep trying a few times. Disk Utility can be finicky with this sometimes. 
 
 ### OS X El Capitan (10.11) and above
-El Capitan's Disk Utility will refuse to reformat resulting drives. Use the included "Restore USB Drive" tool instead. This should also work on partially written disks as long as it shows up in Finder.
+El Capitan's Disk Utility will refuse to reformat resulting drives. Use the included "Restore USB Drive"[1] tool instead. This should also work on partially written disks as long as it shows up in Finder.
+
+[1] https://github.com/linusbobcat/restore-linux-usb-drive
