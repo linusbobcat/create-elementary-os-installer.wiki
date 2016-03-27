@@ -8,7 +8,9 @@ Only recent Macs can boot elementary OS/Linux USB drives using this app. Create 
 - Mac Pro5,1 (Mid 2010)
 
 ## How to find out your Mac model
-Open the Apple menu and select ``About this Mac`` to compare it to the list. In OS X Mavericks (10.9) and below, select ``More Info`` afterward selecting ``About this Mac``. Check the ``Model Identifier`` to compare it to the list.
+On OS X 10.10 and above, open the Apple menu and select ``About this Mac`` to compare it to the list.
+
+On OS X Mavericks (10.9) and below, select ``More Info`` afterward selecting ``About this Mac``. Check the ``Model Identifier`` to compare it to the list.
 
 ## Options for Older Macs
 There are three options for older Macs that don't normally allow booting USB drives out of the box:
