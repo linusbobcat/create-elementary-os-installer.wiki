@@ -1,4 +1,4 @@
-Only recent Macs can boot elementary OS/Linux USB drives using this app. Create elementary OS Installer will, as of v0.3 and higher, check whether the Mac is older than the following Mac models and give a warning:
+Macs made before 2010s may have issues booting elementary OS/Linux USB drives using this app. Create elementary OS Installer will, as of v0.3 and higher, check whether the Mac is older than the following Mac models and give a warning:
 
 - Macbook7,1 (Mid 2010)
 - MacBook Pro7,1 (Mid 2010)
