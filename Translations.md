@@ -37,3 +37,19 @@ This is the default name that "Restore USB Drive" will use for the resulting USB
 Testing translations without creating or restoring elementary OS USBs' is easy as long as you have OS X. Just open any of the apps in Applescript, comment out the whole script, add the contents of ``language-tester.scpt``, and run the script. Do note that you can't edit any translations while Applescript Editor/Script Editor is open as it won't pick up any of the changes made.
 
 Last of all, please make sure your spelling and grammar are in good order.
+
+## Credits
+
+Translators can be viewed on Transifex, these folks have submitted translations prior to the move to Transifex. Many of these overlap.
+
+Thanks to [Adolfo Jayme-Barrientos](https://github.com/fitojb) for Catalan, Spanish, and Mexican Spanish translations.
+
+Thanks to [Jung-Kyu Park](https://github.com/bagjunggyu) for Korean translations.
+
+Thanks to [Leonardo Lemos](https://github.com/kydrix) for Portugese and Brazillian Portugese translations.
+
+Thanks to [Влад Мерк](https://github.com/dveezhok) for Russian translations.
+
+Thanks to [Pascal Müller](https://github.com/paesku) for German translations.
+
+Thanks to [Gildev](https://github.com/GilDev) for French translations.
